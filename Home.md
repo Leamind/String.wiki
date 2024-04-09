@@ -1,0 +1,3 @@
+Welcome to the String wiki!
+
+No RMI automatic switch with any and or most Urnp applications...
